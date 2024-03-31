@@ -3,7 +3,7 @@
 	3. 算子在xxx地方仍有使用，需要迁移到PHI<br />
 
 
-|  | op | file | 分类 | kernels/单测存在文件 |
+|  | op | file | 分类 | python/test目录存在文件 |
 | - | - | - | - | - |
 | 1 | abs_p | paddle/fluid/operators/prim_ops/abs_p_op.cc | 3 | python/paddle/incubate/autograd/primops.py |
 | 2 | adadelta | paddle/fluid/operators/optimizers/adadelta_op.cc | 1 | paddle/phi/kernels/cpu/adadelta_kernel.cc<br />paddle/phi/kernels/gpu/adadelta_kernel.cu<br />paddle/phi/kernels/xpu/adadelta_kernel.cc |
